@@ -1,13 +1,13 @@
 # 📌 Eventos no DOM – JavaScript
 
-** Lissandra Ester Santana Santos – TSI**
+**Lissandra Ester Santana Santos – TSI**
 
 ***Este repositório apresenta uma explicação clara e objetiva sobre **Eventos no DOM**, abordando sintaxe básica, conceitos avançados e exemplos reais de uso.  
 Também inclui uma PoC (Prova de Conceito) prática com um **contador de cliques**, usando `addEventListener()`, como pedido na atividade.***
 
 ---
 
-## Exemplos nesse repositório:
+## 🌞 Exemplos nesse repositório:
 1. ***Botão contador de cliques;***
 2. ***Input com validação em tempo real;***
 3. ***Delegation em lista dinâmica;***
@@ -15,7 +15,7 @@ Também inclui uma PoC (Prova de Conceito) prática com um **contador de cliques
 
 ---
 
-## O que são eventos no DOM?
+## 🤔 O que são eventos no DOM?
 
 Eventos no **DOM (Document Object Model)** são sinais de que algo aconteceu na página web, tipo um clique do mouse, o carregamento de uma página ou o envio de um formulário. E o JavaScript pode ser usado para *"ouvir"* esses eventos e executar ações, permitindo criar interações dinâmicas com a página.
 
@@ -37,13 +37,13 @@ O JavaScript permite “escutar” esses eventos e reagir a eles, tornando a int
 
 ---
 
-## Desafio (PoC):
+## 💀 Desafio (PoC):
 Veja o arquivo [desafio.md](desafio.md)
 
 Abra o `index.html` no navegador.
 ---
 
-## Links Úteis:
+## 🧷 Links Úteis:
 - Meu perfil: https://www.github.com/devlissandra
 - MDN Web Docs
 - W3school
@@ -55,6 +55,7 @@ O método **addEventListener()** é utilizado na maioria dos casos. É ele que *
 
 ```js
 elemento.addEventListener("evento", funçãoCallback);
+
 
 
 
