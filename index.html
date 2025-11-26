@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplos de Eventos no DOM</title>
+</head>
+<body>
+
+    <h1>Meus exemplos de Eventos no DOM</h1>
+
+    <!-- Exemplo 1: Validação em tempo real com input -->
+    <h2>1. Validação enquanto digita </h2>
+    <input type="text" id="campo" placeholder="digite aqui">
+    <p id="msg"></p>
+    <hr>
+
+    <!-- Exemplo 2: Event Delegation em lista -->
+    <h2>2. Lista com Delegation (clica nas tarefas)</h2>
+    <ul id="lista">
+        <li>Estudar eventos</li>
+        <li>Fazer o PoC</li>
+        <li>Apresentar</li>
+    </ul>
+    <button onclick="adicionar()">Adicionar nova tarefa</button>
+    <hr>
+
+    <!-- Exemplo 3: Botão mágico que mostra foto -->
+    <h2>3. Botão mágico - clica e aparece foto!</h2>
+    <button id="botaoMagico">Mostrar foto surpresa</button>
+    <br><br>
+    <img id="foto" src="" width="500" style="display:none;">
+    <hr>
+
+    <script src="script.js"></script>
+</body>
+</html>
